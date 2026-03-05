@@ -1,0 +1,20 @@
+# Build output
+bin/
+obj/
+
+# Content pipeline intermediates
+Content/bin/
+Content/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Rider
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
